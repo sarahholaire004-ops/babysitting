@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Baby-sitting - Noémy</title>
+</head>
+<body>
+    <h1>Service de Baby-sitting</h1>
+    <p>Bonjour ! Je m'appelle Noémy et je propose de garder vos enfants.</p>
+
+    <h2>À propos de moi</h2>
+    <p>J'ai 13 ans, je suis sérieuse et responsable et j'aime m'occuper des enfants.</p>
+
+    <h2>Mes disponibilités</h2>
+    <ul>
+        <li>Mercredi après-midi(16h a 21h)</li>
+        <li>Week-end(9h à 21h)</li>
+        <li>Vacances scolaires(Sauf grande vacances!!!,je suis en zone B)</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Téléphone : 07 69 3 45 46</p>
+    <p>Email : noemy.rino@outlook.fr</p>
+</body>
+</html>
