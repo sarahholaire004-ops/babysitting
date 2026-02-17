@@ -10,6 +10,8 @@
 
     <h2>À propos de moi</h2>
     <p>J'ai 13 ans, je suis sérieuse et responsable et j'aime m'occuper des enfants.</p>
+    
+    <img src="https://tse2.mm.bing.net/th/id/OIP.W6jgKw_KFns4VVV777NVoQHaEc?rs=1&pid=ImgDetMain&o=7&rm=3.jpg" alt="Description de l'image" width="300">
 
     <h2>Mes disponibilités</h2>
     <ul>
